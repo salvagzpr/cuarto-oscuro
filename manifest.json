@@ -1,0 +1,3 @@
+{"name":"Cuarto oscuro","short_name":"Cuarto oscuro","id":"./","start_url":"./","scope":"./","lang":"es","display":"standalone","background_color":"#2a0709","theme_color":"#7d1613",
+"icons":[{"src":"icono-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icono-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icono-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}],
+"shortcuts":[{"name":"Tareas","url":"./?v=tareas"},{"name":"Cuaderno","url":"./?v=cuaderno"}]}

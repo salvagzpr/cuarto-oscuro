@@ -1,21 +1,25 @@
-# <Nombre del proyecto>
+# Cuarto oscuro
 
-> Normas comunes de los proyectos personales: leer antes el CLAUDE.md de salvagzpr/ops (privado). Si hay conflicto, prevalecen las de este archivo.
+Cuaderno y lista de chequeo para cuidar las fotos: qué toca hacer, qué tareas quedan y notas. El método y los scripts de las fotos están en el repositorio privado `salvagzpr/gestion-fotos`.
 
-<Una o dos frases: qué es y para qué sirve.>
+Antes de trabajar aquí se lee `CLAUDE.md` del repositorio privado `salvagzpr/ops` (normas comunes). Las de este archivo prevalecen.
 
-- Publicado en: <dirección, o «sin publicar»>
-- Datos: <hoja privada, o «no guarda datos»>
-- Visibilidad: <privado, o público y por qué>
+## Normas de obligado cumplimiento
 
-## Normas propias
-- <Lo que no se puede romper en este proyecto y por qué.>
-- Tras cada cambio medianamente significativo, actualizar los `.md` afectados y subirlos en el mismo turno, sin esperar a que se pida.
-- Un tema por archivo, menos de 200 líneas y a ser posible menos de 80. Todo `.md` nuevo se añade a este índice.
+- Repositorio público: solo código. Nunca la clave, el enlace personal, la dirección del script, datos reales ni copias `.json`.
+- La hoja privada de la cuenta personal es el lugar único de los datos.
+- La aplicación solo guarda si una tarea está hecha: no entra en servidores ni en bibliotecas de fotos.
+- Tiene que seguir siendo muy sencilla: tres pantallas.
+- Conservar pestañas y columnas de la hoja y las claves `co-*` del navegador, o convertirlas.
+- Publicar primero el script y después la página. Antes, pasar las pruebas.
+- Con cada versión, entrada arriba de `NOVEDADES.md` y subir `?v=` en `index.html` y `V` en `sw.js`.
 
 ## Índice
-- `docs/pendientes.md`: punto de retorno. Leerlo primero.
-- `docs/funcionamiento.md`: qué hace y cómo está hecho.
-- `docs/decisiones.md`: decisiones y descartes, con su motivo.
-- `docs/aprendizajes.md`: errores resueltos, límites y trucos.
-- `docs/pruebas.md`: cómo probar antes de publicar.
+
+- `docs/funcionamiento.md`: pantallas, datos y seguridad.
+- `docs/diseno.md`: idea visual.
+- `docs/publicar.md`: instalación y pruebas.
+- `docs/pruebas.md`: qué se ha probado y qué no.
+- `docs/pendientes.md`: lo que falta.
+- `docs/aprendizajes.md`: fallos y su causa.
+- `docs/decisiones.md`: historial.

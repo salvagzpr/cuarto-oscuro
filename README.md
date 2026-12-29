@@ -1,8 +1,5 @@
-# <Nombre del proyecto>
+# Cuarto oscuro
 
-<Qué es, en una frase.>
+Aplicación web personal para no perder de vista las tareas de las fotos: procesos que se repiten, tareas por carretes y un cuaderno. No contiene datos: sin enlace personal, la página está vacía.
 
-Para Claude: empezar por [CLAUDE.md](CLAUDE.md).
-
-<!-- Al crear un proyecto con esta plantilla: 1) leer CLAUDE.md de salvagzpr/ops; 2) completar lo que va entre < >;
-3) borrar los .md que no se usen, también del índice; 4) añadir la fila en docs/inventario.md de ops; 5) borrar este comentario. -->
+Letras: Covered By Your Grace y Barlow Condensed, licencia OFL (en `letras/`). Dibujos propios.

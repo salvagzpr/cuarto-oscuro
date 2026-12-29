@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Cuarto oscuro</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Cuaderno y lista de chequeo para cuidar las fotos.">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#2a0709">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icono.svg"><link rel="apple-touch-icon" href="icono-192.png">
+<link rel="preload" href="letras/mano.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=1">
+</head><body data-v="hoy">
+<div id="luz" aria-hidden="true"></div>
+<header><svg id="lampara" viewBox="0 0 90 92" aria-hidden="true"><path d="M45 0v34" stroke="#120304" stroke-width="3"/><path d="M33 34h24l5 14H28z" fill="#1c0607"/><path class="bom" d="M29 48h32q4 24-16 26Q25 72 29 48z"/></svg>
+<h1>Cuarto oscuro</h1><button id="mas" aria-label="Opciones"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 8h22M4 15h17M4 22h22"/></svg></button></header>
+<div id="aviso" hidden role="status"></div>
+<main>
+<section id="hoy"><p class="frase" id="frase"></p><div id="cuerdas"></div>
+<div id="cubeta"><div class="borde"><h2>Fotos por comparar</h2><div id="agua"></div></div><button class="lapiz" id="llego">Han llegado fotos nuevas</button></div></section>
+<section id="tareas" hidden><p class="frase" id="ftareas"></p><div id="mesa"></div></section>
+<section id="cuaderno" hidden><div class="hoja"><form id="apunta"><label for="txt">Apuntar</label><textarea id="txt" rows="2" maxlength="5000" placeholder="Lo que se le ocurra sobre las fotos"></textarea><button class="lapiz">Apuntar</button></form><div class="filtro" role="group" aria-label="Qué se muestra"><button data-f="" aria-pressed="true">Todo</button><button data-f="nota" aria-pressed="false">Mis notas</button><button data-f="hecho" aria-pressed="false">Lo hecho</button></div><div id="lineas"></div></div></section>
+</main>
+<nav><button data-v="hoy"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M1 5q19 6 38 0"/><path d="M12 7v17h16V7M16 3v7M24 3v7"/></svg>Hoy</button><button data-v="tareas"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M2 5h36v20H2zM11 10h18v10H11zM5 8v2M5 14v2M5 20v2M35 8v2M35 14v2M35 20v2"/></svg>Tareas</button><button data-v="cuaderno"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M8 3h24v24H8zM8 8H4M8 15H4M8 22H4M14 10h12M14 16h12M14 22h7"/></svg>Cuaderno</button></nav>
+<dialog id="dlg"><button id="cierra" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div id="dc"></div></dialog><div id="msg" popover="manual" role="status"></div>
+<script src="dibujos.js?v=1"></script><script src="datos.js?v=1"></script><script src="app.js?v=1"></script>
+</body></html>
